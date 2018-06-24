@@ -26,9 +26,7 @@ Recipe: Filled Map and Redstone Dust to Empty Map
 Recipe: Writable Book and Redstone Dust to Writable Book
 
 ![Written Book](https://github.com/Stormwind99/Palimpsest/raw/master/src/resources/screenshots/recipe-written_book.png)
-
 Recipe: Written Book and Redstone Dust to Book
 
 ![Enchanted Book](https://github.com/Stormwind99/Palimpsest/raw/master/src/resources/screenshots/recipe-enchanted_book.png)
-
 Recipe: Enchanted Book and Redstone Dust to Book
