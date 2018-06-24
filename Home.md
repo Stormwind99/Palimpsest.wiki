@@ -16,3 +16,10 @@ This mod contains shapeless recipes that, when one of the following items is rub
 1. Collected some low power Enchanted Books you don't need?  Recycle them into Books to use for new enchantments.
 1. Accidentally create multiple Filled Maps of the same area?  Erase the the duplicate Filled Maps to use again.
 1. Use [Bibliocraft](http://www.bibliocraftmod.com/)'s Atlas with Filled Maps but accidentally create a Filled Map of the wrong scale level?  Erase it!
+
+## Recipes
+
+![Filled Map](https://github.com/Stormwind99/Palimpsest/raw/master/src/resources/screenshots/recipe-filled_map.png)
+![Enchanted Book](https://github.com/Stormwind99/Palimpsest/raw/master/src/resources/screenshots/recipe-enchanted_book.png)
+![Writable Book](https://github.com/Stormwind99/Palimpsest/raw/master/src/resources/screenshots/recipe-writable_book.png)
+![Written Book](https://github.com/Stormwind99/Palimpsest/raw/master/src/resources/screenshots/recipe-written_book.png)
